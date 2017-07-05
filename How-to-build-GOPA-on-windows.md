@@ -14,11 +14,11 @@ goto `https://git-scm.com/downloads`, download windows version, install with def
 
 4.Open system environment, set GOPATH to "C:\Users\Administrator\go"
 
-5.Mkdir C:\Users\Administrator\go\src\github.com\medcl
+5.Mkdir C:\Users\Administrator\go\src\github.com\infinitbyte
 
 6.Clone GOPA source code, open command terminal
 
-run `cd C:\Users\Administrator\go\src\github.com\medcl`
+run `cd C:\Users\Administrator\go\src\github.com\infinitbyte`
 
 run `build.bat`
 
