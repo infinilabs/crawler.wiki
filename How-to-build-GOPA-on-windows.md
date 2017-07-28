@@ -18,7 +18,7 @@ goto `https://git-scm.com/downloads`, download windows version, install with def
 
 6.Clone GOPA source code, open command terminal
 
-run `cd C:\Users\Administrator\go\src\github.com\infinitbyte`
+run `cd C:\Users\Administrator\go\src\github.com\infinitbyte\gopa`
 
 run `build.bat`
 
