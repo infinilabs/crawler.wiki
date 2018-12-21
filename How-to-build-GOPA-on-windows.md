@@ -20,7 +20,7 @@ goto `https://git-scm.com/downloads`, download windows version, install with def
 
 run `cd C:\Users\Administrator\go\src\github.com\infinitbyte\gopa`
 
-create `build.bat` with below content and run.
+create `build.bat` with content below and run.
 ```
 set GOPATH=%CD%;%GOPATH%
 echo %GOPATH%
