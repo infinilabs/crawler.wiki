@@ -20,6 +20,16 @@ goto `https://git-scm.com/downloads`, download windows version, install with def
 
 run `cd C:\Users\Administrator\go\src\github.com\infinitbyte\gopa`
 
-run `build.bat`
+create `build.bat` with below content and run.
+```
+set GOPATH=%CD%;%GOPATH%
+echo %GOPATH%
+mkdir bin
+
+rem Install TDM-GCC first!  http://tdm-gcc.tdragon.net/download
+
+go build -o bin/gopa.exe
+```
+
 
 7.Done
